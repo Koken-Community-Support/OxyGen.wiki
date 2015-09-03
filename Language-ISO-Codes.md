@@ -1,5 +1,5 @@
 This is a list of language ISO codes that is to be used inside OxyGen info.json
-For example the Swedish branch of OxyGen is distinct by: "version": "2.1.0-SE"
+For example the Swedish branch of OxyGen is distinct by: "version": "2.1.0-sv"
 
 And the branch, if you decide to translate the UI, should be named as: Swedish_UI
 
