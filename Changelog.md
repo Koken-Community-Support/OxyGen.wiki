@@ -109,3 +109,19 @@
 ***
 
 ### v2.1.0
+> * Swedish translation
+> * Automatic version check! (Cred: @Hard-One )
+Now OxyGen preforms a check if your running the latest version, if not you will be notified (in Admin->Site->Home) with the option to jump over to the OxyGen thread.
+An option to preform a automatic install as the themes from koken.me is "in the works"
+> * Categories and tags got them self a new style, and is now fully functional!
+> * Essay.lens now also displays the tags and categories assigned
+> * The bug in IE where the image grid in album.lens and albums.lens only showing two colums instead of three is fixed (Cred: @iamdave210 )
+> * Moved around some "stuff" in content.lens to make sure images is displayed as expected
+> * Fixed a bug where the "donation pop-up" did not display if there where no images in the assagined Pulse source (Cred: @Hard-One )
+> * EXIF settings can now be set individually for each template
+> * Added fixed size to the footer containers, so thning dosent mover around the whole screen.
+> * Removed references to PJAX, since this is not used.
+> * Social icons in footer is now centered
+
+***
+
