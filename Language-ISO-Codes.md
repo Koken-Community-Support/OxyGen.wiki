@@ -1,6 +1,8 @@
 This is a list of language ISO codes that is to be used inside OxyGen info.json
 For example the Swedish branch of OxyGen is distinct by: "name": "OxyGen SE"
 
+And the branch, if you decide to translate the UI, should be named as: OxyGen_SE
+
 Language | ISO Code
 ------------ | -------------
 Abkhazian | ab
