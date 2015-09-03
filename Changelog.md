@@ -2,33 +2,47 @@
 ### v1.9RC2
 > * Removed splash templates
 > * And moved slideshow source to settings
+
 ***
+
 ### v1.9RC3
 > * Fixed harcoded RSS labels in footer
 > * Added option to disable images open in lightbox
 > * Moved around some settings
 > * Album categories should work now?
 > * Images settings
+
 ***
+
 ### v1.9RC4
 > * Missed to add "settings and icon" to a segment!
+
 ***
+
 ### v1.9.0
 > * Update README.md
+
 ***
+
 ### v1.9.1
 > * Added a third nav group that is display in the lower right of the index page to let German users comply with regulations in a easy and non-obtrusive way.
+
 ***
+
 ### v1.9.3
 > * Added a third logo/site title option that is a combination of them both On index the logo is displayed, on all other pages the site title with a smaller logo inline is displayed. This combination option can be seen on varoystrand.se
 > * Option to set the logo/site title to fixed (it scrolls with the page) or absolute (it stays when scrolling down the page).
 > * Added a fallback text to the slideshow if now content is found in the choosen source.
 > * Changed the credit url for OxyGen to point to the documentation page on varoystrand.se instead of the root.
 > * Credit now also displays the theme description on mouse over.
+
 ***
+
 ### v2.0.0RC1
 > * added one more aspect ratio
+
 ***
+
 ### v2.0.0
 > * Added a third logo/site title option that is a combination of them both
 > * On index the logo is displayed, on all other pages the site title with a smaller logo inline is displayed.
@@ -46,19 +60,25 @@
 > * Credit now also displays the theme description on mouse over.
 > * Fixed some JS-errors that haunted me.
 > * The timeline got a minor update: hens the timeline divider...
+
 ***
+
 ### v2.0.1
 > * tags.lens now uses infinite loading and listens to the load limit set in admin
 > * tagline settings does nothing for the moment: it dosent play well with the slidein sidebar menu: so i deactivated the tagline
 > * Fixed some spelling errors in info.json
 > * Tweaked the credit links to make them even less intrusive for those who like to show them
 > * Stopped using Githubs own archives for releases since they contain periods (.) that makes Koken not load the theme
+
 ***
+
 ### v2.0.2
 > * Replaced hardcoded stuff with variables
 > * Removed the tar.gz archives since 99% downloads the .zip file
 > * Added option to donate directly from the theme it self (this is ONLY visible to the admin, your visitors wont see anything!!!!!)
+
 ***
+
 ### v2.0.6
 > * Added some "logic" to the combi title option.
 > * Now it checks if there is any image attached, if not it uses the ordinary site title css.
@@ -66,10 +86,14 @@
 > * Added option to turn of date in album.lens
 > * Added option to turn of the donation box (if you have donated... ;) )
 > * Extended the album cover options, you can now set the background opacity and text color your self.
+
 ***
+
 ### v2.0.7
 > * Fixed a bug introduced in v2.0.6 that affected the setting of album cover font color and opacity.
+
 ***
+
 ### v2.0.8
 > * German translation!
 > * Option to change the style of the down arrow in the covers.
@@ -81,5 +105,7 @@
 > * Fixing the menu bug that been there since the Norma-days.
 > * Varios bugs and things "not worth mentioning"
 > * Fixed the bug where content.lens wont show the image if "hide editorial images" was not enabled: https://github.com/BlackSkorpio/OxyGen/commit/b8af196f86399be4f9517393bafff6ada902a9f2#comments
+
 ***
+
 ### v2.1.0
