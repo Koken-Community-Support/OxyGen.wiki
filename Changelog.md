@@ -1,4 +1,6 @@
 ## Changelog
+This is the complete changelog for OxyGen.
+For historical purposes it's also includes the part before OxyGen: Norma 1.1 & 1.5
 ### Norma 1.1
 > * Dependencies & version required
 > * Added depencies to footer settings
@@ -31,6 +33,7 @@
 ***
 
 ### v1.9RC2
+> * OxyGen is officially released to the public
 > * Removed splash templates
 > * And moved slideshow source to settings
 
@@ -63,7 +66,7 @@
 ### v1.9.3
 > * Added a third logo/site title option that is a combination of them both On index the logo is displayed, on all other pages the site title with a smaller logo inline is displayed. This combination option can be seen on varoystrand.se
 > * Option to set the logo/site title to fixed (it scrolls with the page) or absolute (it stays when scrolling down the page).
-> * Added a fallback text to the slideshow if now content is found in the choosen source.
+> * Added a fallback text to the slideshow if now content is found in the chosen source.
 > * Changed the credit url for OxyGen to point to the documentation page on varoystrand.se instead of the root.
 > * Credit now also displays the theme description on mouse over.
 
@@ -80,13 +83,13 @@
 > * This combination option can be seen on varoystrand.se
 > * Option to set the logo/site title to fixed (it scrolls with the page) or absolute (it stays when scrolling down the page).
 > * Added a opacity setting to logo, sitetitle, sitetitle combination and the regular menu.
-> * Added a fallback text to the slideshow if now content is found in the choosen source.
-> * New menu options: The regular menu collapsed (default), The regular menu expanded, A slidein sidebar that automatically expand/collapse on mouse over/out (very exprimental use it at your own risk) This is a option in the theme settings
+> * Added a fallback text to the slideshow if now content is found in the chosen source.
+> * New menu options: The regular menu collapsed (default), The regular menu expanded, A slidein sidebar that automatically expand/collapse on mouse over/out (very experimental use it at your own risk) This is a option in the theme settings
 > * Tags are now fully functional!
 > * Album grid: It's now possible to disable the imagename when hovering over.
 > * Fixed a bug with Editorial images that rendered a blank content.lens if hide_editorial_img was false (default).
 > * Footer: Fixed a formating bug when not filling out any personal info.
-> * OxyGen is fully compatible with Daniel Mullers excelent lightbox replacement: PhotoSwipe.
+> * OxyGen is fully compatible with Daniel Mullers excellent lightbox replacement: PhotoSwipe.
 > * Changed the credit url for OxyGen to point to the documentation page on varoystrand.se instead of the root.
 > * Credit now also displays the theme description on mouse over.
 > * Fixed some JS-errors that haunted me.
@@ -96,7 +99,7 @@
 
 ### v2.0.1
 > * tags.lens now uses infinite loading and listens to the load limit set in admin
-> * tagline settings does nothing for the moment: it dosent play well with the slidein sidebar menu: so i deactivated the tagline
+> * tagline settings does nothing for the moment: it docent play well with the slidein sidebar menu: so i deactivated the tagline
 > * Fixed some spelling errors in info.json
 > * Tweaked the credit links to make them even less intrusive for those who like to show them
 > * Stopped using Githubs own archives for releases since they contain periods (.) that makes Koken not load the theme
@@ -134,7 +137,7 @@
 > * Fixing bug #30 categories.lens shows no content.
 > * categories.lens now shows content from images. essays and albums. Still need to polish the output a bit, but it is functional as of now.
 > * Fixing the menu bug that been there since the Norma-days.
-> * Varios bugs and things "not worth mentioning"
+> * Various bugs and things "not worth mentioning"
 > * Fixed the bug where content.lens wont show the image if "hide editorial images" was not enabled: https://github.com/BlackSkorpio/OxyGen/commit/b8af196f86399be4f9517393bafff6ada902a9f2#comments
 
 ***
@@ -146,11 +149,11 @@ Now OxyGen preforms a check if your running the latest version, if not you will 
 An option to preform a automatic install as the themes from koken.me is "in the works"
 > * Categories and tags got them self a new style, and is now fully functional!
 > * Essay.lens now also displays the tags and categories assigned
-> * The bug in IE where the image grid in album.lens and albums.lens only showing two colums instead of three is fixed (Cred: @iamdave210 )
+> * The bug in IE where the image grid in album.lens and albums.lens only showing two columns instead of three is fixed (Cred: @iamdave210 )
 > * Moved around some "stuff" in content.lens to make sure images is displayed as expected
-> * Fixed a bug where the "donation pop-up" did not display if there where no images in the assagined Pulse source (Cred: @Hard-One )
+> * Fixed a bug where the "donation pop-up" did not display if there where no images in the assigned Pulse source (Cred: @Hard-One )
 > * EXIF settings can now be set individually for each template
-> * Added fixed size to the footer containers, so thning dosent mover around the whole screen.
+> * Added fixed size to the footer containers, so things docent move around the whole screen.
 > * Removed references to PJAX, since this is not used.
 > * Social icons in footer is now centered
 
