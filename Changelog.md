@@ -1,13 +1,14 @@
 This is the complete changelog for OxyGen.
 For historical purposes it's also includes the part before OxyGen: Norma 1.1 & 1.5
-### Norma 1.1
+### Norma (pre OxyGen)
+### 1.1
 > * Dependencies & version required
 > * Added depencies to footer settings
 > * Also added koken version required to ensure that norma only runs on systems with the latest tested koken version
 
 ***
 
-### Norma 1.5
+### 1.5
 > * Added featured image to the header of pages, to keep consistency with essays (this can be turned of)
 > * Added the featured image for the essay to the Essays listing
 > * Set the opacity of the album name overlay, so you now still can see the coverpicture of the album
@@ -30,6 +31,8 @@ For historical purposes it's also includes the part before OxyGen: Norma 1.1 & 1
 > * Minor fixes in some lens templates.
 
 ***
+
+## OxyGen
 
 ### v1.9RC2
 > * OxyGen is officially released to the public
