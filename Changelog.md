@@ -1,4 +1,35 @@
 ## Changelog
+### Norma 1.1
+> * Dependencies & version required
+> * Added depencies to footer settings
+> * Also added koken version required to ensure that norma only runs on systems with the latest tested koken version
+
+***
+
+### Norma 1.5
+> * Added featured image to the header of pages, to keep consistency with essays (this can be turned of)
+> * Added the featured image for the essay to the Essays listing
+> * Set the opacity of the album name overlay, so you now still can see the coverpicture of the album
+> * Added the img name to an overlay (as in the above)
+> * Added lazy loading for album images
+> * Spinner is now displayed while images is loaded
+> * Added lazy loading to the images
+> * Same title overlay as in albums
+> * Clicking a image now opens the image directly in lightbox
+> * Spinner is now displayed while images is loaded
+> * Added footer to pages: two different to choose from, a big footer that is more graphic and a small footer only containing some contact info and copyright.
+> * Added infinite loading to all pages loading content. When you reach the end of a page it now loads next "chunk" of content automatically, a nice loading message is displayed to inform the visitor that new content is loaded
+> * Lightbox now contains a pictureinformation box with, EXIF, Copyright, Tags and more
+> * Settings for what footer to show, what info to show there
+> * Settings to turn of the Disqus plugin on certain pages
+> * Setting to turn of the sharing on certain pages
+> * Setting to choose how much content to load on every page
+> * Now there is check preformed to make sure that norma is running inside latest tested koken.
+> * Added a credit overlay to the index.lens (can be turned of in settings) linking back to Koken.me and John.
+> * Minor fixes in some lens templates.
+
+***
+
 ### v1.9RC2
 > * Removed splash templates
 > * And moved slideshow source to settings
