@@ -1,4 +1,3 @@
-## Changelog
 This is the complete changelog for OxyGen.
 For historical purposes it's also includes the part before OxyGen: Norma 1.1 & 1.5
 ### Norma 1.1
