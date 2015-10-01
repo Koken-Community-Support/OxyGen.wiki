@@ -55,7 +55,7 @@ Galician | gl |
 Gaelic (Scottish) | gd | 
 Gaelic (Manx) | gv | 
 Georgian | ka | 
-German | de | 2.1.0
+German | de | 2.1.5
 Greek | el | 
 Greenlandic | kl | 
 Guarani | gn | 
@@ -138,7 +138,7 @@ Somali | so |
 Spanish | es | 
 Sundanese | su | 
 Swahili (Kiswahili) | sw | 
-Swedish | sv | 2.1.0
+Swedish | sv | 2.1.5
 Syriac |   | 
 Tagalog | tl | 
 Tajik | tg | 
